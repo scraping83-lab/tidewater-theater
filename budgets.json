@@ -1,0 +1,9 @@
+[
+  {
+    "path": "/*",
+    "resourceSizes":[
+      {"resourcetype": "image", "budget":1000},
+      {"resourceType:"total", "budget": 300 }
+    ]
+  }
+]
