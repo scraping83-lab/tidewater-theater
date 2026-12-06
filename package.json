@@ -1,0 +1,8 @@
+{
+  "name": "tidewater-theater",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@lhci/cli": "0.15.1"
+  }
+}

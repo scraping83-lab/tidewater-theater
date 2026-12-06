@@ -1,0 +1,4 @@
+node_modules/
+.lighthouseci/
+*.report.html
+*.report.json
