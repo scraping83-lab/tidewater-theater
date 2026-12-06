@@ -5,18 +5,18 @@
       "url": ["http://localhost/index.html"],
       "numberOfRuns": 1
   },
-    "assert":{
-      "assertions":{
-        "categories:performance": ["error", {"minScore": 0.9}],
-        "categories:accessibility": ["error", {"minScore":0.9}],
-        "image-alt":["error", {"minScore": 1}],
-        "document-title": ["error", {"minScore":1}],
-        "viewport": ["error", {"minScore":1}]
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.9}],
+        "categories:accessibility": ["error", { "minScore":0.9}],
+        "image-alt":["error", { "minScore": 1}],
+        "document-title": ["error", { "minScore": 1 }],
+        "viewport": ["error", { "minScore": 1 }]
       }
     },
     "upload": {
       "target": "filesystem",
-      "outputDir" "./.lighthouseci"
+      "outputDir": "./.lighthouseci"
     }
   }
 }
