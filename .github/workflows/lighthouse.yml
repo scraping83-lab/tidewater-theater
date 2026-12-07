@@ -21,7 +21,9 @@ jobs:
         run: npx lhci autorun --config=./lighthouserc.json
       - name: Budget gate
         if: always()
-        run: node scripts/check-budget.js | tee budget-report.md
+        run: |
+          set -o pipefail
+          node scripts/check-budget.js | tee budget-report.md
       - name: Summary
         if: always()
         run: |
